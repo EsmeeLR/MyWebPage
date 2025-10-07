@@ -4,14 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mi Página Personal</title>
+    <link rel="stylesheet" href="./css/styless.css">
 </head>
 <body>
-    <header></header>
-        <h1>Bienvenido a mi Página Personal</h1>
-        <img src="https://estag.fimagenes.com/img/3/3/Q/4/G/3Q4G_900.jpg" alt="Mi Foto de perfil">
-        <h2>Esmeralda Luna Romano - Developer 😊</h2>
-    <main></main>
-        <section>
+    <header>
+        <div class="bg">
+            <h1>Bienvenido a mi Página Personal</h1>
+            <img src="./images/perfil.png" alt="Mi Foto de perfil">
+            <h2>Esmeralda Luna Romano - Developer 😊</h2>
+        </div>
+    </header>
+    <main>
+        <section class="card"> 
+            <div class="img">
+                <img src="./images/futt.jpg" alt="">
+            </div>
             <h3>Curiosidades sobre mí</h3>
             <ol>
                 <li>Me gusta el deporte</li>
@@ -19,15 +26,21 @@
                 <li>Me gusta que me digan Emeli</li>
             </ol>
         </section>
-        <section>
+        <section class="card">
+            <div class="img">
+                <img src="./images/pechuga.jpg" alt="">
+            </div>
             <h3>Mi top 3 de comidas</h3>
             <ol>
-                <li>La Pasta</li>
-                <li>Pechugas empanizadas</li>
-                <li>Coliflor</li>
+                <li>🍝 La Pasta</li>
+                <li>🍗 Pechugas empanizadas</li>
+                <li>🧀 El queso</li>
             </ol>
         </section>
-        </section>
+        <section class="card">
+            <div class="img">
+                <img src="./images/estrella.jpeg" alt="">
+            </div>
             <h3>Mis películas favoritas</h3>
             <ol>
                 <li>Bajo La Misma Estrella</li>
@@ -35,9 +48,11 @@
                 <li>Maze Runner</li>
             </ol>
         </section>
+    </main>
     <footer>
-        <p>Visita mi perfil de <a href=""">GitHub>/a></p>
-    <input type="email" placeholder="email">
+        <p>Visita mi perfil de <a href=""">GitHub</a></p>
+        <input type="esmeralda.lunaromano@gmail.com" placeholder="email">
+        <button id="button">>Suscribete!</button>
     </footer>
 </body>
 </html>
